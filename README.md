@@ -154,8 +154,10 @@ into a brake via its own back-EMF.
 ## What is on board
 
 <p align="center">
-  <img src="assets/robot-isometric.png" width="620" alt="Isometric view of the robot showing the two decks, drive wheels, sensors and control board">
+  <img src="assets/robot-isometric.gif" width="620" alt="Isometric cutaway of the robot: the two decks, drive wheels, sensors and control board, with each range sensor pinging in turn">
 </p>
+
+<p align="center"><i>Each sensor pings in turn — front, right, left — which is the order the firmware polls them in.</i></p>
 
 | Part | Count | Job |
 |---|:--:|---|

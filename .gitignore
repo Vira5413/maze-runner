@@ -26,3 +26,6 @@ RemoteSystemsTempFiles/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# ---- superseded by the animated version ----
+assets/robot-isometric.png
